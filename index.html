@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Integrálszámítás – interaktív tananyag emelt szintre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],macros:{tg:'\\operatorname{tg}',R:'\\mathbb{R}',dx:'\\,dx'}},svg:{fontCache:'global'},startup:{typeset:false}};</script>
+<script src="js/mathjax-tex-svg.js"></script>
+</head>
+<body class="" data-mod="0">
+<header class="hero"><div class="wrap">
+<div class="kicker">Emelt szintű matematika érettségi</div>
+<h1>Integrálszámítás – önálló tanuláshoz</h1>
+<p>Hét egymásra épülő modul: elmélet bizonyításokkal, mozgatható ábrák, lépésről lépésre levezetett megoldások, végtelen gyakorló, tesztek és szóbeli felkészítő.</p>
+<div class="chips"><span class="chip">7 modul</span><span class="chip">mozgatható laborok</span><span class="chip">szóbeli felkészítő</span><span class="chip">telefonon és gépen is</span></div>
+</div></header>
+<main class="wrap">
+<section class="card" id="how"><h2><span class="num">⚑</span>Hogyan használd?</h2><div class="body">
+<ol><li>Haladj <b>sorban</b>, mert minden modul az előzőkre épül. A <a href="modul6.html">6. modul</a> kiegészítő, kihagyhatod.</li>
+<li>Olvasd el az elméletet, és mozgasd a <b>laborok</b> csúszkáit: figyeld meg, mi változik és mi nem.</li>
+<li>A <b>kidolgozott példák</b> nyitva vannak. Takard le a megoldást, gondolkodj, aztán hasonlítsd össze.</li>
+<li>A <b>gyakorlófeladatokat</b> papíron oldd meg, <b>ábrával</b>, minden lépést leírva. Írd be az eredményt, és csak utána nyisd ki a megoldást.</li>
+<li>A <b>végtelen gyakorló</b> mindig új számokkal kérdez, teljes levezetéssel. Addig csináld, amíg háromszor egymás után hibátlan!</li>
+<li>Írd meg a modul <b>mini tesztjét</b>, és jelöld az önértékelő listán, mit tudsz már.</li>
+<li>A <a href="modul7.html">7. modul</a> végén vár a <b>szóbeli felkészítő</b> és a <b>záró teszt</b>.</li></ol>
+<div class="legend"><span><span class="tag D">D</span>definíció</span><span><span class="tag T">T</span>tétel, összefüggés</span><span><span class="tag B">B</span>bizonyítás</span><span><span class="tag F">F</span>feladattípus</span><span><span class="kieg" style="margin-left:0">kiegészítő</span> követelményen túli, a záró teszt nem kéri</span></div>
+<div class="box tip" style="margin-top:12px"><span class="lbl">Tudnivaló</span><p>Az integrálszámításban a szöget mindig <b>radiánban</b> mérjük: a számológép legyen <b>RAD</b> módban. A haladásodat ez a böngésző tárolja ezen az eszközön; másik eszközön vagy privát módban nulláról indul.</p></div>
+<div class="keylg"><span><i style="background:#2a4bb0"></i>függvény</span><span><i style="background:#c23b3b"></i>érintő</span><span><i style="background:#7a3fb5"></i>primitív vagy integrálfüggvény</span><span><i style="background:#1f8a4c;opacity:.45"></i>tengely feletti rész</span><span><i style="background:#c23b3b;opacity:.35"></i>tengely alatti rész</span><span><i style="background:#d9841c;opacity:.5"></i>két görbe közti rész</span></div>
+<div class="box imp"><span class="lbl">Előfeltétel</span><p>Differenciálszámítás (deriválási szabályok, érintő, monotonitás, szélsőérték), sorozatok határértéke, a szögfüggvények radiánban. A deriváláshoz az 1. modul elején rövid ismétlő és szintfelmérő van.</p></div>
+</div></section>
+<section class="card"><h2><span class="num">▤</span>Modulok és haladásom</h2><div class="body"><div class="mods" id="mods"></div></div></section>
+<section class="card"><h2><span class="num">★</span>Hol tartok?</h2><div class="body"><div id="overall"></div><div id="weak"></div><div id="finalBox"></div></div></section>
+<section class="card"><h2><span class="num">⌖</span>Követelménytérkép</h2><div class="body"><p>Az emelt szintű vizsgakövetelmény 3.4.3 (Integrálszámítás) pontja és a kapcsolódó részek: melyik modulban találod őket?</p>
+<div class="tbl-wrap"><table class="tbl map"><tr><th class="l">Követelmény</th><th>Modul</th></tr><tr><td class="l">A kétoldali közelítés módszere</td><td style="white-space:nowrap"><a href="modul1.html">1</a></td></tr><tr><td class="l">A határozott integrál szemléletes fogalma folytonos függvényekre</td><td style="white-space:nowrap"><a href="modul1.html">1</a></td></tr><tr><td class="l">A határozott integrál tulajdonságai</td><td style="white-space:nowrap"><a href="modul1.html">1</a></td></tr><tr><td class="l">Az integrálfüggvény fogalma</td><td style="white-space:nowrap"><a href="modul2.html">2</a></td></tr><tr><td class="l">A primitív függvény fogalma</td><td style="white-space:nowrap"><a href="modul2.html">2</a></td></tr><tr><td class="l">Newton–Leibniz-tétel</td><td style="white-space:nowrap"><a href="modul3.html">3</a></td></tr><tr><td class="l">Polinomfüggvények grafikonja alatti terület</td><td style="white-space:nowrap"><a href="modul4.html">4</a></td></tr><tr><td class="l">A szinusz- és a koszinuszfüggvény grafikonja alatti terület</td><td style="white-space:nowrap"><a href="modul4.html">4</a></td></tr><tr><td class="l">Összetett feladatok más témakörökkel (függvényvizsgálat, érintő, sorozat, valószínűség)</td><td style="white-space:nowrap"><a href="modul5.html">5</a> <a href="modul7.html">7</a></td></tr><tr><td class="l">A csonkagúla és a csonkakúp térfogatképletének bizonyítása (4.8 pont)</td><td style="white-space:nowrap"><a href="modul7.html">7</a></td></tr><tr><td class="l">Szóbeli vizsga: definíció, tétel és bizonyítás, feladat, alkalmazás, történet</td><td style="white-space:nowrap"><a href="modul7.html">7</a></td></tr></table></div></div></section>
+<section class="card"><h2><span class="num">↺</span>Haladás törlése</h2><div class="body"><p>Itt törölheted a mentett önértékelést, a teszteredményeket és a gyakorló számlálókat.</p>
+<div class="row"><button type="button" class="ghost" id="rst">Haladás törlése…</button><button type="button" id="rstYes" style="display:none;background:var(--red)">Igen, töröld mindet</button><button type="button" class="ghost" id="rstNo" style="display:none">Mégsem</button></div></div></section>
+<style>.mod .h.c1{background:#2b6fd0}.mod .h.c2{background:#0e8a8a}.mod .h.c3{background:#7a3fb3}.mod .h.c4{background:#b4560f}.mod .h.c5{background:#c23b66}.mod .h.c6{background:#8a6d1f}.mod .h.c7{background:#1f3a68}.stat{display:flex;justify-content:space-between;gap:8px;font-size:13.5px;margin-top:4px}.stat b{color:var(--navy);text-align:right}.map td,.map th{font-size:15px}</style>
+</main>
+<script src="js/app.js"></script>
+<script>
+T.boot(function () {
+  var MODS = [{"n": 1, "sc": 7, "end": ["sum", "prop"], "tasks": 5, "t": "A határozott integrál", "d": "Deriválás ismétlése, alsó és felső összeg, előjeles terület, tulajdonságok", "pts": "alap: erre épül minden"}, {"n": 2, "sc": 7, "end": ["prim"], "tasks": 8, "t": "Primitív függvény", "d": "Integrálfüggvény, T′ = f, primitív függvény, alapintegrálok, átalakítás", "pts": "fogalmak és technika"}, {"n": 3, "sc": 6, "end": ["nl", "nltrig"], "tasks": 7, "t": "Newton–Leibniz-tétel", "d": "A tétel bizonyítással, határozott integrálok, hibakereső, átlagérték", "pts": "szóbeli tétel is"}, {"n": 4, "sc": 6, "end": ["area", "sinarea"], "tasks": 7, "t": "Területszámítás", "d": "Polinomok, a szinusz- és a koszinuszfüggvény, paraméteres feladatok", "pts": "az érettségi követelmény magja"}, {"n": 5, "sc": 6, "end": ["between"], "tasks": 6, "t": "Két görbe között", "d": "Metszéspontok, érintős feladatok, Arkhimédész tétele, szélsőérték", "pts": "összetett területfeladatok"}, {"n": 6, "sc": 5, "end": ["lin"], "tasks": 5, "t": "Integrálási módszerek", "d": "eˣ, 1/x, gyökök, f(ax + b), helyettesítés, parciális integrálás", "pts": "kiegészítő, kihagyható"}, {"n": 7, "sc": 6, "end": ["motion"], "tasks": 4, "t": "Alkalmazások, vizsga", "d": "Mozgás, munka, térfogat, 16 pontos feladatok, szóbeli felkészítő, záró teszt", "pts": "vizsgafelkészítés"}];
+  function pct(a, b) { return b ? Math.round(100 * a / b) : 0; }
+  function cls(p) { return p >= 85 ? 'good' : p >= 60 ? 'mid' : 'low'; }
+  var host = T.$('#mods'), totKnown = 0, totSc = 0, tests = 0, weak = [];
+  MODS.forEach(function (m) {
+    var known = 0, i;
+    for (i = 1; i <= m.sc; i++) if (T.get('sr:' + m.n + ':' + i) === 'g') known++;
+    var test = T.get('test:m' + m.n, null);
+    totKnown += known; totSc += m.sc;
+    if (test) { tests++; if (test.s / test.m < 0.75) weak.push({ href: 'modul' + m.n + '.html', t: m.n + '. modul: ' + m.t, a: test.s, b: test.m }); }
+    var extra = '';
+    if (m.end.length) { var ok = 0; m.end.forEach(function (id) { ok += (T.get('pr:' + id, { ok: 0 }).ok || 0); }); extra += '<div class="stat"><span>Végtelen gyakorlóban megoldva</span><b>' + ok + '</b></div>'; }
+    if (m.tasks) { var done = T.keys('tk:' + m.n + ':').filter(function (k) { return /:ok$/.test(k) && T.get(k, 0) === 1; }).length; extra += '<div class="stat"><span>Gyakorlófeladat megoldva</span><b>' + done + ' / ' + m.tasks + '</b></div>'; }
+    var a = T.el('a', 'mod');
+    a.href = 'modul' + m.n + '.html';
+    a.innerHTML = '<div class="h c' + m.n + '"><b>' + m.n + '</b>' + m.t + '</div>' +
+      '<div class="c">' + m.d + '<div class="pts">' + m.pts + '</div></div>' +
+      '<div class="f"><div class="bar"><i style="width:' + pct(known, m.sc) + '%"></i></div>' +
+      '<div class="stat"><span>Önértékelés</span><b>' + known + ' / ' + m.sc + ' „Tudom”</b></div>' +
+      '<div class="stat"><span>Mini teszt</span><b>' + (test ? test.s + ' / ' + test.m + ' pont' : 'még nincs') + '</b></div>' + extra + '</div>';
+    host.appendChild(a);
+  });
+  var done = pct(totKnown, totSc), oral = T.get('oral', null), os = oral ? oral.reduce(function (s, v) { return s + (+v || 0); }, 0) : 0;
+  T.$('#overall').innerHTML = '<p><b>Összesítés:</b> ' + totKnown + ' / ' + totSc + ' pontot jelöltél „Tudom”-nak, és ' + tests + ' / ' + MODS.length + ' modulteszted van.' + (os ? ' Utolsó szóbeli próbafelelet (önértékelés): ' + os + ' / 35 pont.' : '') + '</p><div class="bar ' + cls(done) + '" style="margin:6px 0 4px"><i style="width:' + done + '%"></i></div>';
+  var w = T.$('#weak');
+  if (!tests) w.innerHTML = '<p class="note">A mini tesztek után itt megjelenik, mely modulokat érdemes újra átnézni.</p>';
+  else if (!weak.length) w.innerHTML = '<div class="box tip"><span class="lbl">Ismétlés</span><p>Minden megírt mini tesztben legalább 75%-ot értél el.</p></div>';
+  else w.innerHTML = '<div class="box trap"><span class="lbl">Ezt érdemes ismételni</span><ul>' + weak.map(function (x) { return '<li><a href="' + x.href + '">' + x.t + '</a> (' + x.a + '/' + x.b + ')</li>'; }).join('') + '</ul></div>';
+  var fin = T.get('test:final', null), fb = T.$('#finalBox');
+  if (fin) {
+    var h = '<div class="box ex"><span class="lbl">Záró teszt</span><div class="score">' + fin.s + ' / ' + fin.m + ' pont (' + pct(fin.s, fin.m) + '%)</div>';
+    Object.keys(fin.t).sort().forEach(function (tp) {
+      var r = fin.t[tp], q = pct(r[0], r[1]), n = parseInt(tp, 10);
+      h += '<div class="topicrow"><span>' + (n ? '<a href="modul' + n + '.html">' + tp + '</a>' : tp) + '</span><div class="bar ' + cls(q) + '"><i style="width:' + q + '%"></i></div><b>' + r[0] + '/' + r[1] + '</b></div>';
+    });
+    fb.innerHTML = h + '</div>';
+  } else fb.innerHTML = '<p class="note">A záró teszt eredménye itt jelenik meg, miután megírtad a <a href="modul7.html#s7">7. modul végén</a>.</p>';
+  var rst = T.$('#rst'), yes = T.$('#rstYes'), no = T.$('#rstNo');
+  rst.onclick = function () { rst.style.display = 'none'; yes.style.display = ''; no.style.display = ''; };
+  no.onclick = function () { rst.style.display = ''; yes.style.display = 'none'; no.style.display = 'none'; };
+  yes.onclick = function () { T.resetAll(); location.reload(); };
+});
+</script>
+</body>
+</html>
